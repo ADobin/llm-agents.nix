@@ -169,6 +169,11 @@ inputs.nixpkgs.lib.extend (
         githubId = 32300164;
         name = "Mix";
       };
+      ADobin = {
+        github = "ADobin";
+        githubId = 1153715;
+        name = "Alex Dobin";
+      };
     };
   }
 )

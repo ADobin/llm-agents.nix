@@ -1,0 +1,11 @@
+{
+  "version": "1.0.25",
+  "urls": {
+    "x86_64-linux": "https://github.com/github/app/releases/download/v1.0.25/GitHub-Copilot-linux-x64.deb",
+    "aarch64-linux": "https://github.com/github/app/releases/download/v1.0.25/GitHub-Copilot-linux-arm64.deb"
+  },
+  "hashes": {
+    "x86_64-linux": "sha256-y7/MsssGgyywznLT9iSm32g6CWsHAmCokvbfP+cTXOA=",
+    "aarch64-linux": "sha256-6FIuhhdIt3jkWeddIo2iZdhlLteJZwOBChnDqk5duDM="
+  }
+}

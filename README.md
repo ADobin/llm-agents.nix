@@ -90,6 +90,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 
 </details>
 <details>
+<summary><strong>copilot-desktop</strong> - Agent-native desktop app for GitHub Copilot</summary>
+
+- **Source**: binary
+- **License**: unfree
+- **Homepage**: https://github.com/github/app
+- **Usage**: `nix run github:numtide/llm-agents.nix#copilot-desktop -- --help`
+- **Nix**: [packages/copilot-desktop/package.nix](packages/copilot-desktop/package.nix)
+
+</details>
+<details>
 <summary><strong>crush</strong> - The glamourous AI coding agent for your favourite terminal</summary>
 
 - **Source**: source
